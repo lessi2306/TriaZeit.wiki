@@ -6,9 +6,9 @@
 
 [Editieren](https://github.com/lessi2306/TriaZeit/wiki/Editieren)
 
-[Remote Zeitnahme](https://github.com/lessi2306/TriaZeit/wiki/rZeitnahme)
+[Remote Zeitnahme](https://github.com/lessi2306/TriaZeit/wiki/Remote-Zeitnahme)
 
-[Startnr. abgleichen](https://github.com/lessi2306/TriaZeit/wiki/Abgleich)
+[Startnummer abgleichen](https://github.com/lessi2306/TriaZeit/wiki/Startnummer-abgleichen)
 
 [Ansicht](https://github.com/lessi2306/TriaZeit/wiki/Ansicht)
 
