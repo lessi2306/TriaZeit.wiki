@@ -2,16 +2,16 @@
 
 [Installation](https://github.com/lessi2306/TriaZeit/wiki/Installation)
 
-Zeitnahme
+[Zeitnahme](https://github.com/lessi2306/TriaZeit/wiki/Zeitnahme)
 
-Editieren
+[Editieren](https://github.com/lessi2306/TriaZeit/wiki/Editieren)
 
-Rem. Zeitnahme
+[Rem. Zeitnahme](https://github.com/lessi2306/TriaZeit/wiki/rZeitnahme)
 
-Startnr. abgleichen
+[Startnr. abgleichen](https://github.com/lessi2306/TriaZeit/wiki/Abgleich)
 
-Ansicht
+[Ansicht](https://github.com/lessi2306/TriaZeit/wiki/Ansicht)
 
-Optionen
+[Optionen](https://github.com/lessi2306/TriaZeit/wiki/Optionen)
 
-Sonstiges
+[Sonstiges](https://github.com/lessi2306/TriaZeit/wiki/Sonstiges)
