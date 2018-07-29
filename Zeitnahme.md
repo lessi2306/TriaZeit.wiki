@@ -55,7 +55,7 @@ Alternativ zur Zeitmessung mit der Tages-Uhrzeit kann unter "Extras/Optionen" ei
 
 Das folgende Bild zeigt diesen Modus in der Startposition, diesmal mit einer in Hundertstelsekunden dargestellten Zeit.
 
-https://www.selten.de/trz/img/triazeit2.gif
+![](https://www.selten.de/trz/img/triazeit2.gif)
 
 Durch Betätigung der Eingabe-Taste (alternativ Funktionstaste F3 oder Schaltfläche "Start") läuft die Uhr los und gleichzeitig wird diese Schaltfläche zur Zeitnahme-Schaltfläche umfunktioniert. In der weiteren Funktion sind Uhrzeit- und Stoppuhr-Modus identisch.
 
