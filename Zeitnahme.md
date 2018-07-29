@@ -46,7 +46,7 @@ Im Startnummer-Modus können zusätzlich zur Startnummer und der erfassten Zeit 
 
 Der nachfolgende Screenshot zeigt TriaZeit mit beiden zusätzlichen Spalten.
 
-
+![](https://www.selten.de/trz/img/triazeit1.gif)
 
 Diese Zusatzinformationen können dabei helfen, Zahlendreher in Startnummern schneller zu erkennen.
 
@@ -56,7 +56,7 @@ Alternativ zur Zeitmessung mit der Tages-Uhrzeit kann unter "Extras/Optionen" ei
 
 Das folgende Bild zeigt diesen Modus in der Startposition, diesmal mit einer in Hundertstelsekunden dargestellten Zeit.
 
-
+https://www.selten.de/trz/img/triazeit2.gif
 
 Durch Betätigung der Eingabe-Taste (alternativ Funktionstaste F3 oder Schaltfläche "Start") läuft die Uhr los und gleichzeitig wird diese Schaltfläche zur Zeitnahme-Schaltfläche umfunktioniert. In der weiteren Funktion sind Uhrzeit- und Stoppuhr-Modus identisch.
 
