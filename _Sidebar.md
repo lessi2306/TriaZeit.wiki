@@ -1,4 +1,4 @@
-Installation
+[Installation](https://github.com/lessi2306/TriaZeit/wiki/Installation)
 Zeitnahme
 Editieren
 Rem. Zeitnahme
