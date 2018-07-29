@@ -1,6 +1,6 @@
 # Übersicht
 
-Das Programm **TriaZeit ** dient zur Zeiterfassung von Teilnehmern während eines Wettkampfes. Die Zeiterfassungsdaten werden zeilenweise in eine Zeiterfassungs-Textdatei mit der Erweiterung .trz gespeichert, die anschließend mit dem Programm Tria zur Auswertung der Ergebnisse eingelesen werden kann.
+Das Programm **TriaZeit** dient zur Zeiterfassung von Teilnehmern während eines Wettkampfes. Die Zeiterfassungsdaten werden zeilenweise in eine Zeiterfassungs-Textdatei mit der Erweiterung .trz gespeichert, die anschließend mit dem Programm Tria zur Auswertung der Ergebnisse eingelesen werden kann.
 
 Jede Zeile enthält neben der aktuellen Uhrzeit je nach Eingabe-Modus entweder eine Startnummer oder eine Transpondernummer (RFID Chip Code) zur Identifizierung des Teilnehmers und dazwischen einen Tabstopp als Trennzeichen. Beide Eingabe-Modi können sowohl in **TriaZeit ** als auch in **Tria ** als Option eingestellt werden und sollten in beiden Programmen übereinstimmen.
 Die Zeit kann optional in Sekunden (hh:mm:ss), Zehntelsekunden (hh:mm:ss,d) oder Hundertstelsekunden (hh:mm:ss,dd) gemessen werden.
