@@ -38,9 +38,8 @@ Die im nächsten Kapitel beschriebenen zusätzlichen Spalten mit Teilnehmernamen
 ## Erweiterte Darstellung
 
 Im Startnummer-Modus können zusätzlich zur Startnummer und der erfassten Zeit optional weitere Informationen dargestellt werden:
-
-    Die Gesamtzahl der Einträge mit dieser Startnummer.
-    Der Name des mit dieser Startnummer gemeldeten Teilnehmers. Diese Daten können aus einer mit Tria erstellten Startliste importiert werden.
+* Die Gesamtzahl der Einträge mit dieser Startnummer.
+* Der Name des mit dieser Startnummer gemeldeten Teilnehmers. Diese Daten können aus einer mit Tria erstellten Startliste importiert werden.
 
 Überschreitungen einer frei wählbaren Maximalzahl oder nicht registrierte Startnummern werden optisch und akustisch signalisiert.
 
