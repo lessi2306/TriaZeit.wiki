@@ -3,7 +3,7 @@ Dieser Modus wird durch Anklicken einer Zelle in der Tabelle oder der Schaltflä
 
 Diese Funktion ist sowohl im Startnummer- als auch im RFID-Modus vorhanden.
 
-![](https://www.selten.de/trz/img/triazeit3.gif)
+![](https://github.com/lessi2306/TriaZeit/blob/master/wiki-img/triazeit3.gif)
 
  Die in der Tabelle eingetragenen Startnummern und Zeiten können beliebig bearbeitet werden. Es können auch neue Einträge am Ende angehängt oder an beliebiger Stelle eingefügt und bestehende Einträge entfernt werden.
 Um die Bearbeitung im Editier-Modus zu erleichtern, werden die Einträge bei Änderung nicht neu sortiert. Die bestehende Reihenfolge bleibt erhalten.
