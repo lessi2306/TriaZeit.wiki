@@ -36,4 +36,4 @@ Bei vertikalen Größenänderungen wird nur die Anzahl der Tabellenzeilen entspr
 
 Das untenstehende Bild zeigt TriaZeit in einem vergrößerten Fenster.
 
-![](https://www.selten.de/trz/img/triazeit4.gif)
+![](https://github.com/lessi2306/TriaZeit/blob/master/wiki-img/triazeit4.gif)
