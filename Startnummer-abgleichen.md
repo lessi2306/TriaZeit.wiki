@@ -8,7 +8,7 @@ Diese Funktion ist nur im Startnummer-Modus vorhanden.
 
 Das nachfolgende Bild zeigt den theoretischen Idealfall, in dem die Startnummern in beiden Dateien vollständig übereinstimmen.
 
-![](https://www.selten.de/trz/img/abgl1.gif)
+![](https://github.com/lessi2306/TriaZeit/blob/master/wiki-img/abgl1.gif)
 
  Die Liste zeigt an der linken Seite die eingelesenen Startnummern, rechts die am Ziel eingetragenen und in der Datei bereits vorhandenen Startnummern und Uhrzeiten und dazwischen die beim Abgleich durchgeführte Aktionen. In diesem Fall sind alle Startnummern identisch und somit auch keine weiteren Aktionen erforderlich.
 
@@ -19,7 +19,7 @@ Wird TriaZeit zur Erstellung der Startnummerndatei verwendet, ist darauf zu acht
 
 Das nächste Beispiel zeigt eine noch fast ideale Situation, wobei in der Zeitdatei mehrere Startnummern fehlen, aber die Zahl der Einträge und die vorhandenen Startnummern übereinstimmen. Die Zeilen mit fehlenden Startnummern sind in diesem Fall grün gefärbt.
 
-![](https://www.selten.de/trz/img/abgl2.gif)
+![](https://github.com/lessi2306/TriaZeit/blob/master/wiki-img/abgl2.gif)
 
  Hier reicht einen Klick auf die "Alle abgleichen"-Schaltfläche um den Abgleich durchzuführen. Die Aktionen können aber auch Zeilenweise mit einem Mausklick auf das jeweilige Aktionsfeld durchgeführt werden.
 Die Änderungen werden nicht sofort sondern erst nach Betätigung der entsprechenden Schaltfläche in der Zeitdatei übernommen.
@@ -31,7 +31,7 @@ Die Einträge in Startnummern- und Zeitdatei können dieser Liste beliebig korri
 
 Ohne Korrekturen würde die Startnummer 107 beim Abgleich nicht übernommen werden.
 
-![](https://www.selten.de/trz/img/abgl3.gif)
+![](https://github.com/lessi2306/TriaZeit/blob/master/wiki-img/abgl3.gif)
 
  Hier wird auch deutlich, dass die Abklärung in Problemfällen wesentlich erleichtert wird, wenn die Bereiche ohne Startnummern in der Zeitdatei möglichst klein sind. Bei der Zeitnahme im Ziel sollten deshalb möglichst viele Startnummern eingetragen werden.
 
@@ -42,6 +42,6 @@ Das nächste Beispiel zeigt zwei vertauschte Startnummern (104 und 105). Zeilen 
 In der Liste wird immer vorausgesetzt, dass die Startnummern in der Startnummerndatei die richtigen sind. Falls der Fehler durch Überholen im Zielkanal entstanden sein sollte, müssten beide Startnummern korrigiert werden.
 Außerdem ist im Block zwischen Startnummern 101 und 108 in der Zeitdatei einen Eintrag mehr vorhanden als in der Startnummerndatei. Ohne gültige Startnummer würde der letzte Eintrag im Block gelöscht werden.
 
-![](https://www.selten.de/trz/img/abgl4.gif)
+![](https://github.com/lessi2306/TriaZeit/blob/master/wiki-img/abgl4.gif)
 
 Voraussetzung für eine übersichtliche und hilfreiche Darstellung in dieser Liste ist, dass die Einträge in beiden Dateien nicht zu stark voneinander abweichen. Bei einer sorgsamen Zeitnahme sollte dies aber auch gegeben sein.
