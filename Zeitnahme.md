@@ -2,7 +2,7 @@
 
 Der nachfolgende Screenshot zeigt die Zeitnahme im Startnummer-Modus.
 
-![](https://github.com/lessi2306/Tria/blob/master/wiki-img/trzshot.gif)
+![](https://github.com/lessi2306/TriaZeit/blob/master/wiki-img/trzshot.gif)
 
 Auf der Tastatur eingegebene Ziffern werden in das obere Startnummer-Feld übertragen und bei Betätigung der Eingabe-Taste (alternativ auch Funktionstaste F5 oder "Zeitnahme"-Schaltfläche) zusammen mit der im benachbarten Feld angegebenen Uhrzeit in die Tabelle übernommen.
 Der letzte Eintrag wird in der Tabelle hervorgehoben dargestellt.
@@ -30,7 +30,7 @@ Damit ist eine voll-automatische Zeitnahme möglich.
 
 Der nachfolgende Screenshot zeigt die Zeitnahme im RFID-Modus.
 
-![](https://github.com/lessi2306/Tria/blob/master/wiki-img/rfid.gif)
+![](https://github.com/lessi2306/TriaZeit/blob/master/wiki-img/rfid.gif)
 
 Eine nachträgliche Bearbeitung in der Tabelle ist wie im Startnummer-Modus möglich.
 Die im nächsten Kapitel beschriebenen zusätzlichen Spalten mit Teilnehmernamen und Anzahl Zeitnahmen sind im RFID-Modus nicht verfügbar.
@@ -45,7 +45,7 @@ Im Startnummer-Modus können zusätzlich zur Startnummer und der erfassten Zeit 
 
 Der nachfolgende Screenshot zeigt TriaZeit mit beiden zusätzlichen Spalten.
 
-![](https://github.com/lessi2306/Tria/blob/master/wiki-img/triazeit1.gif)
+![](https://github.com/lessi2306/TriaZeit/blob/master/wiki-img/triazeit1.gif)
 
 Diese Zusatzinformationen können dabei helfen, Zahlendreher in Startnummern schneller zu erkennen.
 
@@ -55,7 +55,7 @@ Alternativ zur Zeitmessung mit der Tages-Uhrzeit kann unter "Extras/Optionen" ei
 
 Das folgende Bild zeigt diesen Modus in der Startposition, diesmal mit einer in Hundertstelsekunden dargestellten Zeit.
 
-![](https://github.com/lessi2306/Tria/blob/master/wiki-img/triazeit2.gif)
+![](https://github.com/lessi2306/TriaZeit/blob/master/wiki-img/triazeit2.gif)
 
 Durch Betätigung der Eingabe-Taste (alternativ Funktionstaste F3 oder Schaltfläche "Start") läuft die Uhr los und gleichzeitig wird diese Schaltfläche zur Zeitnahme-Schaltfläche umfunktioniert. In der weiteren Funktion sind Uhrzeit- und Stoppuhr-Modus identisch.
 
