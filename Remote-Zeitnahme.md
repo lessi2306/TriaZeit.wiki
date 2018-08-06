@@ -6,7 +6,7 @@ Auch die Maus kann dafür verwendet werden. Sie kann dazu optional über dem Zei
 
 Diese Funktion ist nur im Startnummer-Modus vorhanden.
 
-![](https://www.selten.de/trz/img/mausfix.gif)
+![](https://github.com/lessi2306/TriaZeit/blob/master/wiki-img/mausfix.gif)
 
 Bei dieser Vorgehensweise ist es sinnvoll den Editiermodus zu verwenden und die Startnummern direkt in die Tabelle einzutragen.
 Neue Einträge am Ende der Tabelle können sowohl durch die Eingabe einer neuen Startnummer als auch durch eine neue Zeitnahme erfolgen, je nachdem was zuerst stattfindet.
